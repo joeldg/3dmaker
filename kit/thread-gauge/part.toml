@@ -1,0 +1,4 @@
+name = "Thread pitch combs"
+kind = "gauge"
+status = "ready"
+use = "Press the teeth along a screw. The comb that sits with no gaps gives the pitch. For fine threads under 1 mm use the printed reference card."

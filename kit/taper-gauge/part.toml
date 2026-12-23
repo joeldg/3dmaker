@@ -1,0 +1,4 @@
+name = "Hole taper gauge"
+kind = "gauge"
+status = "ready"
+use = "Slide the narrow end into a round hole until it stops, then read the line at the rim. Each number belongs to the long line on its wide side; short marks are halves. For slots use the step gauge instead."

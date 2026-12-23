@@ -1,0 +1,4 @@
+name = "Pin and screw gauge"
+kind = "gauge"
+status = "ready"
+use = "Find the smallest hole that a pin, shaft or screw passes through. The part is that size or slightly smaller."

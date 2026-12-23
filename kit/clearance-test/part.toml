@@ -1,0 +1,4 @@
+name = "Clearance test"
+kind = "gauge"
+status = "ready"
+use = "Print once per printer and material. Try the peg in each hole, then record the press, snug and sliding numbers in fits.toml."

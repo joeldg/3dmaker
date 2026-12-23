@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3dmaker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23205c4d'/%3E%3Cpath d='M3 12V7M6 12V4M9 12V7M12 12V4' stroke='%23f0cf4e' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<nav id="library" aria-label="Parts">
+  <h1>3dmaker</h1>
+  <div id="parts"></div>
+  <h2>Print on paper</h2>
+  <ul class="links">
+    <li><a href="/sheets/photo-sheet-letter.pdf" target="_blank">Photo sheet</a> <a class="alt" href="/sheets/photo-sheet-a4.pdf" target="_blank">A4</a></li>
+    <li><a href="/sheets/reference-card-letter.pdf" target="_blank">Reference card</a> <a class="alt" href="/sheets/reference-card-a4.pdf" target="_blank">A4</a></li>
+  </ul>
+</nav>
+
+<main id="stage">
+  <canvas id="view" aria-label="3D view of the part"></canvas>
+  <div id="tools" role="toolbar" aria-label="View">
+    <button data-view="iso">Angle</button><button data-view="top">Top</button><button data-view="front">Front</button><button data-view="right">Right</button>
+    <button id="measure" aria-pressed="false">Measure</button>
+  </div>
+  <div id="variants" role="group" aria-label="Version"></div>
+  <output id="reading" hidden></output>
+  <div id="tag" hidden></div>
+  <p id="empty" hidden></p>
+  <div id="busy" hidden role="status"></div>
+</main>
+
+<aside id="panel" aria-label="Part details"></aside>
+
+<dialog id="printer-dialog">
+  <form id="printer-form">
+    <h2>Printer setup</h2>
+    <label>Name <input name="name" required placeholder="Workshop printer" autocomplete="off"></label>
+    <label>Slicer <select name="slicer" required></select></label>
+    <label>Printer and nozzle <select name="machine" required></select></label>
+    <label>Print quality <select name="process" required></select></label>
+    <label>Filament <select name="filament" required></select></label>
+    <label>How prints get there <select name="send">
+      <option value="bambu">Bambu Connect or Bambu Studio (you press Print there)</option>
+      <option value="moonraker">Straight over the network (Snapmaker U1 and other Klipper printers)</option>
+      <option value="slicer">Open in the slicer (any other printer)</option>
+    </select></label>
+    <div id="network" hidden>
+      <label>Network address <input name="host" placeholder="192.168.1.50" autocomplete="off"></label>
+      <label>API key, only if the printer asks for one <input name="api_key" type="password" autocomplete="off"></label>
+    </div>
+    <p class="error" role="alert" hidden></p>
+    <footer><button type="button" id="remove-printer" class="quiet" hidden>Remove printer</button><span></span>
+      <button type="button" class="quiet" data-close>Cancel</button><button class="primary">Save printer</button></footer>
+  </form>
+</dialog>
+
+<dialog id="print-dialog">
+  <form id="print-form">
+    <h2></h2>
+    <dl></dl>
+    <label class="check"><input type="checkbox" required> <span></span></label>
+    <p class="error" role="alert" hidden></p>
+    <footer><span></span><button type="button" class="quiet" data-close>Cancel</button><button class="primary" disabled></button></footer>
+  </form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

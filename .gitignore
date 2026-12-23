@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.tmp
+
+# Printer addresses and keys
+printers.json
+
+# Your own parts stay on this computer: folders can hold photos of your home.
+# To share one:  git add -f parts/<part>
+parts/*
+!parts/example-tube-clip/
+
+# Generated: recreate with ./run build all
+exports/
+sliced/

@@ -1,0 +1,12 @@
+# Clearances that work on your printers, from the clearance test (kit/clearance-test).
+# Each number is the TOTAL added to a hole's diameter, in mm. Copy the example, remove the #
+# signs, and fill in what you measured.
+#
+# [[fit]]
+# printer = "Snapmaker U1"
+# material = "PETG"
+# press = 0.1        # goes in with a mallet or vice, stays put
+# snug = 0.2         # pushes in by hand, no wobble
+# sliding = 0.4      # moves freely
+# peg_measured = 10.05   # calipers across the 10 mm peg
+# date = 2026-12-22

@@ -1,0 +1,4 @@
+name = "Gap step gauge"
+kind = "gauge"
+status = "ready"
+use = "Push the thin end into a slot or gap. The last step that goes in is the gap size."

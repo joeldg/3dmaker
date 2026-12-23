@@ -1,0 +1,19 @@
+#!/bin/bash
+# Runs the 3dmaker tools:  ./run view   ./run build <part>   ./run --help
+set -e
+cd "$(dirname "$0")"
+export PATH="$PATH:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$HOME/.cargo/bin"
+if ! command -v uv >/dev/null 2>&1; then
+  echo "This needs 'uv', a small Python runner. Install it with one of:"
+  echo "  brew install uv"
+  echo "  curl -LsSf https://astral.sh/uv/install.sh | sh"
+  exit 1
+fi
+# A Linux shell may share this folder with the Mac. Keep its environment
+# elsewhere so it never overwrites the Mac's .venv.
+if [ "$(uname)" != "Darwin" ]; then
+  export UV_PROJECT_ENVIRONMENT="${UV_PROJECT_ENVIRONMENT:-$HOME/.cache/3dmaker-venv}"
+fi
+export PYTHONDONTWRITEBYTECODE=1
+if [ "$1" = "test" ]; then shift; exec uv run --quiet python -m pytest -q -p no:cacheprovider "$@"; fi
+exec uv run --quiet python -m maker "$@"

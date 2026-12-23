@@ -1,0 +1,6 @@
+name = "Example: tube clip"
+kind = "missing"
+status = "example"
+device = "Any 16 mm tube"
+material = "PETG"
+caution = ""

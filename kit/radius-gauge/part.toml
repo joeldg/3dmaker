@@ -1,0 +1,4 @@
+name = "Corner radius gauges"
+kind = "gauge"
+status = "ready"
+use = "Hold a leaf against a corner. The scooped corner checks outside corners, the rounded one checks inside corners. No light showing means a match."
