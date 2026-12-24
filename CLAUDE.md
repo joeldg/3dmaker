@@ -156,7 +156,7 @@ When something goes wrong with a part:
 5. **Log it** in `docs/lessons.md`, one row.
 6. **Show Joel the change and get his yes** before committing and pushing: one commit per lesson, `./run test` passing first.
 
-Don't add features, tidy up or reword things nobody has tripped over. Nothing private goes in: no photos, addresses, printer details or descriptions of his home.
+Don't add features, tidy up or reword things nobody has tripped over. Nothing private goes in: no photos (except cropped ones Joel has chosen for the README examples), addresses, printer details or descriptions of his home.
 
 Read `docs/lessons.md` when starting a new part.
 
