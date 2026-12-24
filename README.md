@@ -20,9 +20,11 @@ These are real parts that needed replacing, shown from photo to model to print.
 
 ### A blackout blind clip that snapped
 
-| The original | The new model | Printed |
-|:---:|:---:|:---:|
-| <img src="docs/examples/blind-clip-original.jpg" width="260" alt="Three clear plastic pieces on a measuring grid: two halves of a snapped clip, and a pull tab with a round hole"> | <img src="docs/examples/blind-clip-model.png" width="260" alt="3D model of a folded clip with a pull tab hanging from its bend"> | <img src="docs/examples/blind-clip-printed.jpg" width="260" alt="The printed clip and pull tab in white plastic, side by side on the print bed"> |
+| The original | The new model |
+|:---:|:---:|
+| <img src="docs/examples/blind-clip-original.jpg" width="320" alt="Three clear plastic pieces on a measuring grid: two halves of a snapped clip, and a pull tab with a round hole"> | <img src="docs/examples/blind-clip-model.png" width="320" alt="3D model of a folded clip with a pull tab hanging from its bend"> |
+| **Printed** | **Clip and tab together** |
+| <img src="docs/examples/blind-clip-printed.jpg" width="320" alt="The printed clip and pull tab in white plastic, side by side on the print bed"> | <img src="docs/examples/blind-clip-assembled.jpg" width="320" alt="The printed clip with the pull tab hanging from its bend, on a measuring grid"> |
 
 **The problem:** this clear clip grips the bottom of a pull-down blind, and you pull on the tab to lower it. It snapped in two at the bend.
 
@@ -30,9 +32,11 @@ These are real parts that needed replacing, shown from photo to model to print.
 
 ### A sunshade clip, when you need two and have one
 
-| The original | The new model | Printed |
-|:---:|:---:|:---:|
-| <img src="docs/examples/sunshade-clip-original.jpg" width="260" alt="A black C-shaped plastic clip with a small loop, on a measuring grid"> | <img src="docs/examples/sunshade-clip-model.png" width="260" alt="3D model of the sunshade clip"> | <img src="docs/examples/sunshade-clip-printed.jpg" width="260" alt="The printed sunshade clip in black plastic, standing on the print bed"> |
+| The original | The new model |
+|:---:|:---:|
+| <img src="docs/examples/sunshade-clip-original.jpg" width="320" alt="A black C-shaped plastic clip with a small loop, on a measuring grid"> | <img src="docs/examples/sunshade-clip-model.png" width="320" alt="3D model of the sunshade clip"> |
+| **Printed** | **Next to the original** |
+| <img src="docs/examples/sunshade-clip-printed.jpg" width="320" alt="The printed sunshade clip in black plastic, standing on the print bed"> | <img src="docs/examples/sunshade-clip-compared.jpg" width="320" alt="Two black C-shaped clips on a measuring grid: the printed one, with a thicker loop, beside the original"> |
 
 **The problem:** the sunshade needs two of these clips, and one broke.
 
@@ -40,15 +44,17 @@ These are real parts that needed replacing, shown from photo to model to print.
 
 ### A grow tent corner that kept cracking
 
-| The original | The new model | Printed |
-|:---:|:---:|:---:|
-| <img src="docs/examples/tent-corner-original.jpg" width="260" alt="A metal corner piece joining three tubes, with cracks where the tubes meet"> | <img src="docs/examples/tent-corner-model.png" width="260" alt="3D model of a three-way corner with a thick, solid middle"> | <img src="docs/examples/tent-corner-printed.jpg" width="260" alt="The printed tent corner in black plastic, standing on the print bed"> |
+| The original | The new model |
+|:---:|:---:|
+| <img src="docs/examples/tent-corner-original.jpg" width="320" alt="A metal corner piece joining three tubes, with cracks where the tubes meet"> | <img src="docs/examples/tent-corner-model.png" width="320" alt="3D model of a three-way corner with a thick, solid middle"> |
+| **Printed** | **Next to the original** |
+| <img src="docs/examples/tent-corner-printed.jpg" width="320" alt="The printed tent corner in black plastic, standing on the print bed"> | <img src="docs/examples/tent-corner-compared.jpg" width="320" alt="The black printed corner, with thicker arms and a solid middle, above the metal original on a measuring grid"> |
 
 **The problem:** this corner joins three tent poles. The original is thin welded metal, and it cracks where the tubes meet when the tent is put up and taken down.
 
 **The fix:** not a copy, but a redesign in tough nylon. The middle is solid, the inside corner is filled in, and the walls are thicker. The holes for the poles' push buttons are still there.
 
-> **Where these stand:** all three have been printed, and are shown fresh off the printer. They were sized from photos, and haven't been proven to fit yet.
+> **Where these stand:** all three have been printed, and the blind clip and its tab go together. They were sized from photos, and haven't yet been proven to fit the blind, the sunshade or the tent.
 
 ## What you need
 
